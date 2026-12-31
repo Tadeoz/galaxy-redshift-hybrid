@@ -1,40 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this software or the accompanying datasets, please cite as below."
-title: "UCLA Astrophysics Datalab MLFlow-CNN"
-version: 0.1.0
-date-released: 2025-05-01
-
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.11117528   
-
-repository-code: "https://github.com/Jacob489/MLFlow-CNN/tree/main"
-url: "https://datalab.astro.ucla.edu/index.html"
-
+message: "If you use this code, please cite it as below, and cite GalaxiesML for the data."
+title: "Photometric redshifts with a photonic layer"
 authors:
-  - family-names: Do
-    given-names: Tuan   
-
-  - family-names: Saikrishnan
-    given-names: Srinath   
-
-  - family-names: Nowack
-    given-names: Jacob
-
-  - family-names: Vikram
-    given-names: Seenivasan
-
-  - family-names: Boscoe
-    given-names: Bernie
-
-  - family-names: Chen
-    given-names: Zhuo
-
-  - family-names: Campbell
-    given-names: Chandler
-   
-  
+  - family-names: Aviles Zuniga
+    given-names: Tadeo
 license: MIT
-
-  
-  
+repository-code: "https://github.com/Tadeoz/galaxy-redshift-hybrid"
+references:
+  - type: dataset
+    title: "Data for GalaxiesML: an imaging and photometric dataset of galaxies for machine learning"
+    authors:
+      - family-names: Do
+        given-names: Tuan
+      - family-names: Jones
+        given-names: Evan
+      - family-names: Boscoe
+        given-names: Bernie
+      - family-names: Li
+        given-names: Yun Qi
+      - family-names: Alfaro
+        given-names: Kevin
+    doi: 10.5281/zenodo.11117528
+    license: CC-BY-4.0
